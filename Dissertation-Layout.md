@@ -1,4 +1,4 @@
-# Thesis Layout  
+# Dissertation Layout  
 
 ## 1. Introduction  
 What is it about? Is it at the right level (8)? Is the scope correct? Do not assume that the reader knows anything about the domain. Why should a reader care or be interested?  
